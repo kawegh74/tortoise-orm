@@ -7,6 +7,8 @@ from pydantic import BaseModel
 
 from tortoise.contrib.fastapi import HTTPNotFoundError, register_tortoise
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Tortoise ORM FastAPI example")
 
 
