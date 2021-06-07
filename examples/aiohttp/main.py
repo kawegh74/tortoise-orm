@@ -6,6 +6,8 @@ from models import Users
 
 from tortoise.contrib.aiohttp import register_tortoise
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.DEBUG)
 
 
